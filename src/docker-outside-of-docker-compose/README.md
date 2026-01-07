@@ -60,4 +60,4 @@ The `ports` property in `docker-compose.yml` [publishes](https://docs.docker.com
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-template.json](https://github.com/devcontainers/templates/blob/main/src/docker-outside-of-docker-compose/devcontainer-template.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-template.json](https://github.com/facelessinfluential/templates/blob/main/src/docker-outside-of-docker-compose/devcontainer-template.json).  Add additional notes to a `NOTES.md`._
